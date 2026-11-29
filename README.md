@@ -8,6 +8,9 @@ funktioniert aber genauso in jedem Browser.
 ## Inhalt
 
 - [`index.html`](index.html) – die komplette Seite (HTML + etwas CSS, keine Abhängigkeiten)
+- [`crosstrainer.html`](crosstrainer.html) – zweite Seite im gleichen Stil: Überschrift
+  **„Crosstrainer"**, Text **„Datenabend"**. Aufruf auf der CPU unter
+  `https://<cpu-adresse>/~<app-name>/crosstrainer.html`
 
 ## Ansehen
 
